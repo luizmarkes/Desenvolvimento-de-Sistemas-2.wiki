@@ -17,11 +17,11 @@
 * Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
  
 
-### Modelo de caso de uso:
+# Modelo de caso de uso:
 
-1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
+## 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 
-Usuário:
+* Usuário:
 - Registrar conta
 - Realizar login
 - Criar treino
@@ -29,7 +29,7 @@ Usuário:
 - Acompanhar histórico de treino
 - Mandar sugestões de exercício
 
-Treinador:
+* Treinador:
 - Registrar conta
 - Realizar login
 - Conectar com usuário
@@ -37,12 +37,12 @@ Treinador:
 - Acompanhar histórico de treino do usuário 
 - Mandar sugestões de exercício
 
-Equipe de manutenção:
+* Equipe de manutenção:
 - Verificar sugestões
 - Acrescentar exercício no app
 
-2. Descrever os casos de uso de forma resumida;
+## 2. Descrever os casos de uso de forma resumida;
 
-3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
