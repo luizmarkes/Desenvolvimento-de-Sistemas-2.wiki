@@ -14,7 +14,7 @@
 * Treinador
 
 ## 5. Identifique os principais critérios de qualidade para o produto.
-* Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
+* Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. De forma que seja simples e prático para o usuário visualizar o seu treino e acompanhar seu histórico.
 
 ***
 
