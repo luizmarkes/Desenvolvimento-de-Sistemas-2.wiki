@@ -1,14 +1,10 @@
 Cenário de negócio / Concepção:
 
 1. O problema ou oportunidade percebida;
-* A oportunidade percebida é o aumento no número pessoas de todas as idades realizando atividades físicas e a necessidade de organizar a rotina de treinos em um único lugar.
-
-Desde o fim da pandemia da COVID-19, houve um aumento significativo no número de pessoas que começaram a realizar atividade física. Esse aumento deve-se ao número de pessoas que buscam maior qualidade de vida, não se limitando a um único perfil, tendo pessoas de todas as idades realizando todo tipo de atividade física. 
+* Desde o fim da pandemia da COVID-19, houve um aumento significativo no número de pessoas que começaram a realizar atividade física. Esse aumento deve-se ao número de pessoas que buscam maior qualidade de vida, não se limitando a um único perfil, tendo pessoas de todas as idades realizando todo tipo de atividade física. 
 
 2. A razão ou justificativa para esta demanda;
-* Com cada vez mais pessoas realizando atividades física, há a necessidade de concentrar em um lugar a organização do treino.
-
-Com o aumento no número de pessoas que estão realizando atividade física, houve também o aumento e a necessidade de organização dos treinos que essas pessoas realizam. Sendo assim, 
+* Com o aumento no número de pessoas que estão realizando atividade física, houve também o aumento e a necessidade de concentrar em um único lugar a organização dos treinos que essas pessoas realizam. 
 
 3. A descrição sucinta do produto de software que será produzido;
 * O produto de software a ser produzido é um app mobile para que o usuário ou o treinador possa cadastrar e organizar o treino, podendo acompanhar a evolução ao longo do tempo. 
