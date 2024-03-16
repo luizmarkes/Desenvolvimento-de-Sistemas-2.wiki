@@ -12,16 +12,34 @@
 ## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 * Usuário
 * Treinador
-* Equipe de atualização do sistema
-
+* Equipe manutenção
 ## 5. Identifique os principais critérios de qualidade para o produto.
 * Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
  
-informações sobre a localização e estado do local que precisa de mudanças para acessibilidade. Além disso, a interface prática e intuitiva também é um fator necessário para os usuários reportarem o mais rápido sem dificuldades.
 
 ### Modelo de caso de uso:
 
 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
+
+Usuário:
+- Registrar conta
+- Realizar login
+- Criar treino
+- Modificar treino
+- Acompanhar histórico de treino
+- Mandar sugestões de exercício
+
+Treinador:
+- Registrar conta
+- Realizar login
+- Conectar com usuário
+- Criar treino para usuário
+- Acompanhar histórico de treino do usuário 
+- Mandar sugestões de exercício
+
+Equipe de manutenção:
+- Verificar sugestões
+- Acrescentar exercício no app
 
 2. Descrever os casos de uso de forma resumida;
 
