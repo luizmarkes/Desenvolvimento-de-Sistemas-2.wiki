@@ -15,13 +15,14 @@
 * Equipe manutenção
 ## 5. Identifique os principais critérios de qualidade para o produto.
 * Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
- 
+
+***
 
 # Modelo de caso de uso:
 
 ## 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 
-* Usuário:
+** Usuário:
 - Registrar conta
 - Realizar login
 - Criar treino
@@ -29,7 +30,7 @@
 - Acompanhar histórico de treino
 - Mandar sugestões de exercício
 
-* Treinador:
+** Treinador:
 - Registrar conta
 - Realizar login
 - Conectar com usuário
@@ -37,7 +38,7 @@
 - Acompanhar histórico de treino do usuário 
 - Mandar sugestões de exercício
 
-* Equipe de manutenção:
+** Equipe de manutenção:
 - Verificar sugestões
 - Acrescentar exercício no app
 
