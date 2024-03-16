@@ -15,7 +15,9 @@ Cenário de negócio / Concepção:
 * Equipe de atualização do sistema
 
 5. Identifique os principais critérios de qualidade para o produto.
-* 
+* Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
+ 
+informações sobre a localização e estado do local que precisa de mudanças para acessibilidade. Além disso, a interface prática e intuitiva também é um fator necessário para os usuários reportarem o mais rápido sem dificuldades.
 
 Modelo de caso de uso:
 
