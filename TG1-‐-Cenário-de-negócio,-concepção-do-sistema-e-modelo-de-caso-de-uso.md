@@ -1,5 +1,4 @@
-#### Cenário de negócio / Concepção:
-
+## Cenário de negócio / Concepção:
 
 ## 1. O problema ou oportunidade percebida;
 * Desde o fim da pandemia da COVID-19, houve um aumento significativo no número de pessoas que começaram a realizar atividade física. Esse aumento deve-se ao número de pessoas que buscam maior qualidade de vida, ou algum objetivo específico, não se limitando a um único perfil, tendo pessoas de todas as idades realizando todo tipo de atividade física. 
