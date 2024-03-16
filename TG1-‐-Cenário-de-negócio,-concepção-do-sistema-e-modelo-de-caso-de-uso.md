@@ -12,7 +12,7 @@
 ## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 * Usuário
 * Treinador
-* Equipe manutenção
+
 ## 5. Identifique os principais critérios de qualidade para o produto.
 * Os critérios de qualidade são definidos pelo quão bem o aplicativo conseguirá organizar o treino do usuário. 
 
@@ -34,15 +34,28 @@
 - Registrar conta
 - Realizar login
 - Conectar com usuário
-- Criar treino para usuário
+- Criar treino para o usuário
+- Modificar treino para o usuário
 - Acompanhar histórico de treino do usuário 
 - Mandar sugestões de exercício
 
-** Equipe de manutenção:
-- Verificar sugestões
-- Acrescentar exercício no app
-
 ## 2. Descrever os casos de uso de forma resumida;
+Registrar conta
+>Criar conta dentro do aplicativo
+Realizar login
+>Entrar com a conta já cadastrada dentro do aplicativo
+Criar treino
+>Criar dentro do aplicativo o treino: quais exercícios terão, número de séries, repetições, descanso.
+Criar treino para o usuário
+>Criar dentro do aplicativo o treino para o usuário: quais exercícios terão, número de séries, repetições, descanso.
+Modificar treino
+>Depois do treino já criado, será possível modificar ele e alterar o que desejar
+Modificar treino para o usuário
+>Depois do treino do usuário já criado, será possível modificar ele e alterar o que desejar
+Acompanhar histórico de treino
+>Será possível acompanhar o histórico dos treinos realizados ou não anteriormente
+Acompanhar histórico de treino do usuário 
+>Será possível acompanhar o histórico dos treinos realizados ou não anteriormente do usuário
 
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
