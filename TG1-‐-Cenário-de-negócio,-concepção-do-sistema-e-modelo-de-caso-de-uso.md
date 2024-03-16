@@ -66,8 +66,8 @@ Acompanhar histórico de treino
 Acompanhar histórico de treino do usuário 
 >Será possível acompanhar o histórico dos treinos realizados ou não anteriormente do usuário
 
-
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+![UC01](https://github.com/luizmarkes/Desenvolvimento-De-Sistemas-2/assets/91578780/407bebcd-0ee6-4812-928c-8055b1839627)
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 ![TG1 drawio](https://github.com/luizmarkes/Desenvolvimento-De-Sistemas-2/assets/91578780/ff12e004-026c-4dac-8305-3af4724ce4fc)
