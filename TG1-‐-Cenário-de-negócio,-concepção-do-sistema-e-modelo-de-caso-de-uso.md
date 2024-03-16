@@ -28,7 +28,6 @@
 - Criar treino
 - Modificar treino
 - Acompanhar histórico de treino
-- Mandar sugestões de exercício
 
 ** Treinador:
 - Registrar conta
@@ -37,7 +36,6 @@
 - Criar treino para o usuário
 - Modificar treino para o usuário
 - Acompanhar histórico de treino do usuário 
-- Mandar sugestões de exercício
 
 ## 2. Descrever os casos de uso de forma resumida;
 
@@ -46,6 +44,9 @@ Registrar conta
 
 Realizar login
 >Entrar com a conta já cadastrada dentro do aplicativo
+
+Conectar com usuário
+>O treinador envia para o usuário uma solicitação de conexão; para que ele possa criar um treino, acompanhar o histórico e modificá-lo
 
 Criar treino
 >Criar dentro do aplicativo o treino: quais exercícios terão, número de séries, repetições, descanso.
