@@ -22,14 +22,14 @@
 
 ## 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 
-** Usuário:
+Usuário:
 - Registrar conta
 - Realizar login
 - Criar treino
 - Modificar treino
 - Acompanhar histórico de treino
 
-** Treinador:
+Treinador:
 - Registrar conta
 - Realizar login
 - Conectar com usuário
@@ -70,3 +70,4 @@ Acompanhar histórico de treino do usuário
 ## 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 ## 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+![TG1 drawio](https://github.com/luizmarkes/Desenvolvimento-De-Sistemas-2/assets/91578780/ff12e004-026c-4dac-8305-3af4724ce4fc)
